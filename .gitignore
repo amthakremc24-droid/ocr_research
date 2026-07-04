@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.env
+
+# Large model/checkpoint files
+*.pth
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+
+# Hugging Face / Trainer checkpoints
+checkpoint-*/
+**/checkpoint-*/
+
+# PyTorch Lightning / TensorBoard (if created)
+lightning_logs/
+runs/
+
+# Training runs
+run_*/
+**/run_*/
+
+# Hugging Face checkpoints
+checkpoint-*/
+**/checkpoint-*/
+# Hugging Face model weights
+*.safetensors
+*.bin
+torch
+editdistance
